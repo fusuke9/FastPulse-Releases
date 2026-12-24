@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.0",
-  "releaseNotes": "• Replaced Google Drive updater with automatic GitHub CDN updates\n• Added quiet auto-check on launch (every 6 hours) with top update banner\n• Added SHA-256 checksum verification & live MB/MB download progress\n• Added Releases link and auto-check toggle in Profile → App Updates",
+  "versionCode": 12,
+  "versionName": "1.5.1",
+  "releaseNotes": "• Added confirmation dialogs before deleting weigh-ins, deleting fast history records, and discarding an active fast\n• Reusable destructive confirmation dialog prevents accidental data loss",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "a8be8d8e2709e69e0e92a1f0635a5ac8525d1083d6d3ae1c8a336a81b6de37d5",
-  "sizeBytes": 22779613,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.5.0"
+  "sha256": "e5a30130830da1e6efb86379e1e2d0ea6046a8b41ac21bb9738b75148336fb5a",
+  "sizeBytes": 22732495,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.5.1"
 }
