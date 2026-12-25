@@ -1,15 +1,15 @@
 # FastPulse Releases
 
-Official Android APK releases and automatic in-app updates for **FastPulse** (intermittent fasting, metabolic zones timeline, on-device AI food & drink journal, shareable fasting recap cards, weight tracker, hydration & check-in).
+Official Android APK releases and automatic in-app updates for **FastPulse** (intermittent fasting, metabolic zones timeline, fasting-state aware food & drink journal, consolidated hydration, shareable fasting recap cards, weight tracker & check-in).
 
-## Latest Release: **v2.1.0** (build 19)
+## Latest Release: **v2.2.0** (build 20)
 
 - **Direct APK Download**: [FastPulse-latest.apk](https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk)
 - **Update Manifest**: [version.json](https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/version.json)
-- **SHA-256**: `0c78a1229f5dd41392c88bece9496d72c467d3e36e1e62f36c895263158fa407`
+- **SHA-256**: `f5dc3c3ac068746f195a73de63f8c6285534c3e5f7557ab2e678ea15224e8113`
 
-### What's New in v2.1.0
-- **Interactive Fasting History Recap**: tap any completed fast or calendar day to view exact hours/minutes, completion %, and share of total fast for all 5 metabolic zones
-- **Visual Zone Artwork Reveals**: completed zones glow at 100%, your peak zone clips to the exact % reached with a luminous edge
-- **Segmented Zone Distribution Bar** & **Peak Zone** badges right on Fasting History rows
-- **Instant Share Visual Card (`1080×1560` PNG)**: share a polished dark trophy recap card directly to WhatsApp, Instagram, Telegram, or any app via Android's native Share Sheet
+### What's New in v2.2.0
+- **Consolidated `HYDRATION` Quick-Log Sheet**: `Sip / Gulp (100 ml)`, `Cup (200 ml)`, `Glass (300 ml)`, `½ Bottle`, customizable **`My Bottle`** (default `750 ml`), plus `-50 / +50 / ×2` — logs to both your daily Hydration total and Journal timeline in one tap
+- **`Black Coffee / Americano`** added right up front in fast-safe drink tags
+- **Fasting-State Aware Journal Timeline**: glowing teal `FASTING WINDOW` rail, **`▶ Fast Started`**, **`✓ Fast Ended · Eating Window Open`**, live **`● Fasting in progress`**, and slim uncluttered drink pills with `Fast-Safe` / `Breaks Fast` badges
+- **Smart Auto Break-Fast Toggle**: logging food while a fast is running defaults to `Break Fast` with a toggle to end your active fast immediately

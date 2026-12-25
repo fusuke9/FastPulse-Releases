@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "2.1.0",
-  "releaseNotes": "• Interactive Fasting History Recap: tap any past fast (or any highlighted calendar day) to open a visual trophy sheet with your exact zone percentages and time spent in each metabolic zone\n• Real zone artwork reveals (100% full reveal for completed zones, glowing partial edge for peak zone, dimmed for locked zones)\n• Segmented Zone Time Distribution Bar + Peak Zone badge showing how many of the 5 zones you reached\n• Instant 1-tap Share Visual Card (1080×1560 high-res PNG) right inside the recap sheet or via the quick share icon on every Fasting History row",
+  "versionCode": 20,
+  "versionName": "2.2.0",
+  "releaseNotes": "• Renamed 'WATER TODAY' to 'HYDRATION' — tapping opens a Quick-Log Sheet with real-world presets (Sip/Gulp 100 ml, Cup 200 ml, Glass 300 ml, ½ Bottle, customizable My Bottle) plus -50 / +50 / ×2 controls\n• One-tap logging syncs straight to BOTH your daily Hydration total AND the Food & Drink Journal timeline\n• Added 'Black Coffee / Americano' right up front in fast-safe drink tags (plus Kopi O Kosong, Teh O Kosong, Green Tea, Electrolytes)\n• New Fasting-State Aware Journal Timeline with glowing teal FASTING WINDOW rail, ▶ Fast Started & ✓ Fast Ended milestone banners, live ● Fasting in progress indicator, and slim compact drink rows\n• Smart Auto Break-Fast toggle when logging food while a fast is still running",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "0c78a1229f5dd41392c88bece9496d72c467d3e36e1e62f36c895263158fa407",
-  "sizeBytes": 60846803,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.1.0"
+  "sha256": "f5dc3c3ac068746f195a73de63f8c6285534c3e5f7557ab2e678ea15224e8113",
+  "sizeBytes": 60895955,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.2.0"
 }
