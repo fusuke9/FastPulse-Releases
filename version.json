@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "2.3.0",
-  "releaseNotes": "• Added full Medical & Wellness Disclaimer, Terms of Use & Limitation of Liability (Malaysia), and PDPA-aligned Privacy & Data Notice\n• Active clickwrap consent gate on onboarding and for existing users, recording timestamped consent version (v1.0) in your profile\n• New Legal, Safety & Privacy section in Profile with acceptance date badge and tappable full documents\n• Added contextual estimate notices beside Metabolic Zones, AI Meal Coach cards, BMI / goal projections, Fast Summary sheets, and shared recap cards\n• Added safety warning banner for extended custom fasts over 24 hours",
+  "versionCode": 22,
+  "versionName": "2.4.0",
+  "releaseNotes": "• Added instant cache-busting to App Updates so new releases appear immediately without waiting for CDN cache\n• Added Export My Data (JSON & CSV) in Profile so you can back up or share your fasting, weight, hydration & journal logs anytime\n• Added self-serve Delete Account & All Data in Profile with typed DELETE confirmation, recent sign-in safety check, and full cloud + local photo cleanup\n• Updated Privacy & Data Notice (Malaysia PDPA) to reflect in-app export and account deletion controls",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "8d28ce84f6b74b48c25fe75f9f84fca9cc8ecb73221c9a48251f1cc83b608c91",
-  "sizeBytes": 60945107,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.3.0"
+  "sha256": "401da4fe6a8032428c251f124ce7bd8739e5f64d63eaaae983698ca3e4f58cd0",
+  "sizeBytes": 60977875,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.4.0"
 }
