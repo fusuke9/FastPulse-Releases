@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.0",
-  "releaseNotes": "• On-device AI meal brain (0 API cost, works offline)\n• Auto-detects Android AICore / NPU when available, falling back smoothly to Play Services ML Kit Image Labeling\n• Fasting-aware nutrition coach recognizes local Malaysian dishes (nasi lemak, roti canai, char kway teow, teh tarik, chicken rice, mixed rice) and tailors advice to your fast duration\n• Cached AI insights card (tags, balance score, engine badge, and tip) right on every meal in your Food Journal\n• One-tap 'Analyze Meal On-Device' button for earlier logged meals",
+  "versionCode": 15,
+  "versionName": "1.7.1",
+  "releaseNotes": "• Cleaner App Updates screen: removed the Releases button and Release Page link for a simpler user experience\n• General copy polish across update checks",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "46be30f6863cbb93f738a4f506e8646d30047f8305fcf42bcf4df0ae3e725c9c",
-  "sizeBytes": 23177796,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.7.0"
+  "sha256": "227c1f88f6f8b14886cce87bb530d8e31e24c0afa6f000654eb0175f0930127b",
+  "sizeBytes": 23161412,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.7.1"
 }
