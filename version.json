@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.1",
-  "releaseNotes": "• Cleaner App Updates screen: removed the Releases button and Release Page link for a simpler user experience\n• General copy polish across update checks",
+  "versionCode": 16,
+  "versionName": "1.8.0",
+  "releaseNotes": "• Upgraded to Google Food V1 on-device model via LiteRT (2,024 real dishes incl. Nasi lemak, Char kway teow, Satay, Nasi campur, Mashed potato & Roast/Fried chicken — 100% offline, $0 API cost)\n• Filtered out false non-food labels like Flower/Plant\n• Added 1-tap quick meal tag chips (Chicken, Fish, Egg, Beef, Tofu, Veggies, Rice, Noodles, Bread, Soup, Fried, Sweet) in Log Meal & End Fast dialogs\n• Added a Re-analyze (↻) button right on existing meal cards so you can rescan earlier photos",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "227c1f88f6f8b14886cce87bb530d8e31e24c0afa6f000654eb0175f0930127b",
-  "sizeBytes": 23161412,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.7.1"
+  "sha256": "78cf11db1721c1e44fa25b2ddafc7730a5d1a14b9555b469f04ae3ab1df721fd",
+  "sizeBytes": 60715703,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.8.0"
 }
