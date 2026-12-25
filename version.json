@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.8.0",
-  "releaseNotes": "• Upgraded to Google Food V1 on-device model via LiteRT (2,024 real dishes incl. Nasi lemak, Char kway teow, Satay, Nasi campur, Mashed potato & Roast/Fried chicken — 100% offline, $0 API cost)\n• Filtered out false non-food labels like Flower/Plant\n• Added 1-tap quick meal tag chips (Chicken, Fish, Egg, Beef, Tofu, Veggies, Rice, Noodles, Bread, Soup, Fried, Sweet) in Log Meal & End Fast dialogs\n• Added a Re-analyze (↻) button right on existing meal cards so you can rescan earlier photos",
+  "versionCode": 17,
+  "versionName": "1.9.0",
+  "releaseNotes": "• New Hybrid Clock Bottom Sheet for Adjust Fast Start Time (Today / Yesterday / Calendar pills, live elapsed preview, clock dial + keyboard toggle for digital input, and Now shortcut)\n• Added Edit button (✎) on every meal card in the Food Journal — edit meal type, quick tags, description, or replace/remove the photo\n• Separated 1-tap quick meal tags from the 'What did you eat?' multi-line text area in both Log/Edit Meal and End Fast dialogs\n• Smart cooking-method override: typing roast, grilled, baked, or steamed automatically corrects noisy 'fried' photo predictions on re-analysis",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "78cf11db1721c1e44fa25b2ddafc7730a5d1a14b9555b469f04ae3ab1df721fd",
-  "sizeBytes": 60715703,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.8.0"
+  "sha256": "d132fc1777808074d2edbcb0525af4dadb190a8eebfe5f0d744a417bcbd1a34f",
+  "sizeBytes": 60748471,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.9.0"
 }
