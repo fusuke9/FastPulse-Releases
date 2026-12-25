@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9.0",
-  "releaseNotes": "• New Hybrid Clock Bottom Sheet for Adjust Fast Start Time (Today / Yesterday / Calendar pills, live elapsed preview, clock dial + keyboard toggle for digital input, and Now shortcut)\n• Added Edit button (✎) on every meal card in the Food Journal — edit meal type, quick tags, description, or replace/remove the photo\n• Separated 1-tap quick meal tags from the 'What did you eat?' multi-line text area in both Log/Edit Meal and End Fast dialogs\n• Smart cooking-method override: typing roast, grilled, baked, or steamed automatically corrects noisy 'fried' photo predictions on re-analysis",
+  "versionCode": 18,
+  "versionName": "2.0.0",
+  "releaseNotes": "• Food & Drink Journal upgrade: log both what you ate AND what you drank in the same entry, or log standalone Drinks at any hour\n• Editable timestamps on every Log & Edit dialog with the dark-mode Clock / Digital time picker — backfill past meals/drinks right into their exact timeline slot\n• 1-tap drink quick tags (Water, Kopi O Kosong, Teh O Kosong, Green Tea, Electrolytes, Teh Tarik, Milk / Latte, Juice / Soda) + optional photo picker for drinks\n• Optional '+250 ml to Daily Water' sync checkbox for zero-calorie hydrating drinks (Water, Teh O Kosong, Green Tea, Electrolytes)\n• Smarter fasting-aware Food & Drink AI coaching (flags Fast-Safe Drinks vs Breaks Fast, and spots sweet drink pairings on clean meals)",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "d132fc1777808074d2edbcb0525af4dadb190a8eebfe5f0d744a417bcbd1a34f",
-  "sizeBytes": 60748471,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.9.0"
+  "sha256": "87bee1247a5bad1b07ab8cbedc9b56b9d11a12c16470d20691d84abaccb346e4",
+  "sizeBytes": 60797623,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.0.0"
 }
