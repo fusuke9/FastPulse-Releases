@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.0",
-  "releaseNotes": "• Multi-select moods when finishing a fast and in Daily Check-In\n• Snap or upload break-fast meal photos (auto-compressed WebP ≤ 120 KB to save space)\n• New Food Journal with Meals day timeline, Week photo-strip review, and full-screen viewer\n• Automatic Break Fast meal entry when ending a fast with a photo or note\n• Delete confirmations on all meal entries",
+  "versionCode": 14,
+  "versionName": "1.7.0",
+  "releaseNotes": "• On-device AI meal brain (0 API cost, works offline)\n• Auto-detects Android AICore / NPU when available, falling back smoothly to Play Services ML Kit Image Labeling\n• Fasting-aware nutrition coach recognizes local Malaysian dishes (nasi lemak, roti canai, char kway teow, teh tarik, chicken rice, mixed rice) and tailors advice to your fast duration\n• Cached AI insights card (tags, balance score, engine badge, and tip) right on every meal in your Food Journal\n• One-tap 'Analyze Meal On-Device' button for earlier logged meals",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "e97d89ea1c36ac57217e078ea63290d42554eb0ba09f9f693ff6d40d28ddf798",
-  "sizeBytes": 22798178,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.6.0"
+  "sha256": "46be30f6863cbb93f738a4f506e8646d30047f8305fcf42bcf4df0ae3e725c9c",
+  "sizeBytes": 23177796,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.7.0"
 }
