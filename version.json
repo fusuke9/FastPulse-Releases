@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "2.2.0",
-  "releaseNotes": "• Renamed 'WATER TODAY' to 'HYDRATION' — tapping opens a Quick-Log Sheet with real-world presets (Sip/Gulp 100 ml, Cup 200 ml, Glass 300 ml, ½ Bottle, customizable My Bottle) plus -50 / +50 / ×2 controls\n• One-tap logging syncs straight to BOTH your daily Hydration total AND the Food & Drink Journal timeline\n• Added 'Black Coffee / Americano' right up front in fast-safe drink tags (plus Kopi O Kosong, Teh O Kosong, Green Tea, Electrolytes)\n• New Fasting-State Aware Journal Timeline with glowing teal FASTING WINDOW rail, ▶ Fast Started & ✓ Fast Ended milestone banners, live ● Fasting in progress indicator, and slim compact drink rows\n• Smart Auto Break-Fast toggle when logging food while a fast is still running",
+  "versionCode": 21,
+  "versionName": "2.3.0",
+  "releaseNotes": "• Added full Medical & Wellness Disclaimer, Terms of Use & Limitation of Liability (Malaysia), and PDPA-aligned Privacy & Data Notice\n• Active clickwrap consent gate on onboarding and for existing users, recording timestamped consent version (v1.0) in your profile\n• New Legal, Safety & Privacy section in Profile with acceptance date badge and tappable full documents\n• Added contextual estimate notices beside Metabolic Zones, AI Meal Coach cards, BMI / goal projections, Fast Summary sheets, and shared recap cards\n• Added safety warning banner for extended custom fasts over 24 hours",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "f5dc3c3ac068746f195a73de63f8c6285534c3e5f7557ab2e678ea15224e8113",
-  "sizeBytes": 60895955,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.2.0"
+  "sha256": "8d28ce84f6b74b48c25fe75f9f84fca9cc8ecb73221c9a48251f1cc83b608c91",
+  "sizeBytes": 60945107,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.3.0"
 }
