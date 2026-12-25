@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "2.4.0",
-  "releaseNotes": "• Added instant cache-busting to App Updates so new releases appear immediately without waiting for CDN cache\n• Added Export My Data (JSON & CSV) in Profile so you can back up or share your fasting, weight, hydration & journal logs anytime\n• Added self-serve Delete Account & All Data in Profile with typed DELETE confirmation, recent sign-in safety check, and full cloud + local photo cleanup\n• Updated Privacy & Data Notice (Malaysia PDPA) to reflect in-app export and account deletion controls",
+  "versionCode": 23,
+  "versionName": "2.5.0",
+  "releaseNotes": "• Added Edit (✎) button on every weigh-in entry so you can update weight, body fat %, note, date & time — BMI, trend chart & ETA recalculate automatically\n• Added Quiet Hours (Sleep) for Hydration Nudges in Profile (default 10:00 PM – 7:00 AM, customizable) so water reminders won't wake you up overnight\n• Trimmed ~9.4 MB of emulator-only x86/x86_64 native libs so the universal APK is now ~48.7 MB (faster downloads on mobile data)",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "401da4fe6a8032428c251f124ce7bd8739e5f64d63eaaae983698ca3e4f58cd0",
-  "sizeBytes": 60977875,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.4.0"
+  "sha256": "dcf57863770c6bd643e2c634566c09068113c2e1f0e7e60f9f10deb680288872",
+  "sizeBytes": 51104561,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.5.0"
 }
