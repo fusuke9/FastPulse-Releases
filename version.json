@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.1",
-  "releaseNotes": "• Added confirmation dialogs before deleting weigh-ins, deleting fast history records, and discarding an active fast\n• Reusable destructive confirmation dialog prevents accidental data loss",
+  "versionCode": 13,
+  "versionName": "1.6.0",
+  "releaseNotes": "• Multi-select moods when finishing a fast and in Daily Check-In\n• Snap or upload break-fast meal photos (auto-compressed WebP ≤ 120 KB to save space)\n• New Food Journal with Meals day timeline, Week photo-strip review, and full-screen viewer\n• Automatic Break Fast meal entry when ending a fast with a photo or note\n• Delete confirmations on all meal entries",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "e5a30130830da1e6efb86379e1e2d0ea6046a8b41ac21bb9738b75148336fb5a",
-  "sizeBytes": 22732495,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.5.1"
+  "sha256": "e97d89ea1c36ac57217e078ea63290d42554eb0ba09f9f693ff6d40d28ddf798",
+  "sizeBytes": 22798178,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v1.6.0"
 }
