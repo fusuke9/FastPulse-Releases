@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "2.0.0",
-  "releaseNotes": "• Food & Drink Journal upgrade: log both what you ate AND what you drank in the same entry, or log standalone Drinks at any hour\n• Editable timestamps on every Log & Edit dialog with the dark-mode Clock / Digital time picker — backfill past meals/drinks right into their exact timeline slot\n• 1-tap drink quick tags (Water, Kopi O Kosong, Teh O Kosong, Green Tea, Electrolytes, Teh Tarik, Milk / Latte, Juice / Soda) + optional photo picker for drinks\n• Optional '+250 ml to Daily Water' sync checkbox for zero-calorie hydrating drinks (Water, Teh O Kosong, Green Tea, Electrolytes)\n• Smarter fasting-aware Food & Drink AI coaching (flags Fast-Safe Drinks vs Breaks Fast, and spots sweet drink pairings on clean meals)",
+  "versionCode": 19,
+  "versionName": "2.1.0",
+  "releaseNotes": "• Interactive Fasting History Recap: tap any past fast (or any highlighted calendar day) to open a visual trophy sheet with your exact zone percentages and time spent in each metabolic zone\n• Real zone artwork reveals (100% full reveal for completed zones, glowing partial edge for peak zone, dimmed for locked zones)\n• Segmented Zone Time Distribution Bar + Peak Zone badge showing how many of the 5 zones you reached\n• Instant 1-tap Share Visual Card (1080×1560 high-res PNG) right inside the recap sheet or via the quick share icon on every Fasting History row",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "87bee1247a5bad1b07ab8cbedc9b56b9d11a12c16470d20691d84abaccb346e4",
-  "sizeBytes": 60797623,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.0.0"
+  "sha256": "0c78a1229f5dd41392c88bece9496d72c467d3e36e1e62f36c895263158fa407",
+  "sizeBytes": 60846803,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.1.0"
 }
