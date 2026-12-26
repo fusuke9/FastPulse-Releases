@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "2.6.0",
-  "releaseNotes": "• New 3-tab Food | Drink | Supplement selector at the top of Log / Edit Entry so it's always clear what you're logging\n• Smart time-of-day meal timing (5–10 AM Breakfast, 11 AM–3 PM Lunch, 4 PM Snack, 5–9 PM Dinner, 10 PM–4 AM Snack — or Break Fast when a fast is active) with an Auto badge\n• Dedicated 'What did you drink?' text box on the Drink tab (and optional paired drink section on Food)\n• New Supplement tab with 1-tap tags (Electrolytes, Magnesium, Vitamin D, Omega-3, Creatine, etc.), dose/notes input, and Fast-Safe / May Break Fast detection\n• Multi-photo support (up to 4 auto-compressed WebP photos per entry) with horizontal thumbnail strips and Prev/Next full-screen viewer",
+  "versionCode": 25,
+  "versionName": "2.7.0",
+  "releaseNotes": "• Added profile avatar synced automatically from your Google account (cached cleanly on-device for offline use)\n• Timer Home Screen now shows your circular avatar next to your greeting with a glowing teal ring & live green dot while fasting — tap it to jump straight to Profile\n• Redesigned Profile top header into a centered Hero Card with your 82dp avatar, camera edit badge, and source pill (Synced from Google / Custom Photo / FastPulse Avatar)\n• New Choose Profile Avatar sheet: switch between Google Photo, custom Camera/Gallery photo (auto-compressed WebP), or 6 built-in dark-mode FastPulse avatars (Initials, Leaf, Pulse, Flame, Zen, Spark)",
   "apkUrl": "https://raw.githubusercontent.com/fusuke9/FastPulse-Releases/main/FastPulse-latest.apk",
-  "sha256": "49c3d4d91e9f8230d7ee42518ac6bef3c5559e5e1c186c8352a77b40fe0a1cbc",
-  "sizeBytes": 51137329,
-  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.6.0"
+  "sha256": "a0a98ea64e9b6a955d94b4f2c0ee54471d9c03f2d6bef291ed7f89913421c239",
+  "sizeBytes": 51186481,
+  "releasePageUrl": "https://github.com/fusuke9/FastPulse-Releases/releases/tag/v2.7.0"
 }
